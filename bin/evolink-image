@@ -1,0 +1,11 @@
+#!/usr/bin/env node
+import { main } from '../src/cli.mjs';
+
+main(process.argv.slice(2)).then(
+  (code) => process.exit(code),
+  (err) => {
+    process.stderr.write(`[evolink] unexpected error: ${err.stack ?? err.message}\n`);
+    process.stdout.write(`${JSON.stringify({ ok: false, error: { stage: 'unknown', code: 'internal', message: err.message } })}\n`);
+    process.exit(1);
+  },
+);

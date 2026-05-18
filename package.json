@@ -1,0 +1,22 @@
+{
+  "name": "evolink-image",
+  "version": "0.1.0",
+  "description": "CLI to generate images via Evolink GPT-Image-2 API",
+  "type": "module",
+  "bin": {
+    "evolink-image": "./bin/evolink-image"
+  },
+  "scripts": {
+    "test": "node --test 'test/**/*.test.mjs'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "license": "MIT"
+}
